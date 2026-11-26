@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
+
+# Run output, and anything that might carry a token or real file paths.
+dropbox_links.xlsx
+*.xlsx
+.env
